@@ -1,0 +1,21 @@
+# User-uploaded notes (runtime data, not source)
+notes/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Environment variables (potential secrets)
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
